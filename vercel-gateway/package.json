@@ -1,0 +1,11 @@
+{
+  "name": "synth-mcp-gateway",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@vercel/sandbox": "^2.0.0"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
